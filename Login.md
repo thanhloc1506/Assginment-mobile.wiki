@@ -19,7 +19,8 @@ None
 
 ```
 {
-  token: String # user access token
+  success: true
+  accessToken: String # user access token
 }
 ```
 
