@@ -2,7 +2,7 @@
 
 ## 1. Summary
 
-Sign Up new user by:
+Register new user by:
  - username
  - password
  - email # must be verified email
