@@ -1,8 +1,8 @@
 # MyBK APIs
 ## API sent from app via GET/POST/PUT/DELETE with:
 #### 1. Content-Type: 
-          - application/json (in body) 
-          - multipart/form-data if it requires file attachment (such as avatar for profile)
+    - application/json (in body) 
+    - multipart/form-data if it requires file attachment (such as avatar for profile)
 #### 2. ApiUrl: Protocol/Hostname/api/entityName/...
           - Example: http://localhost:5000/api/users/login
 #### 3. Accept: response format in application/json. Server MUST maintain following json format: 
