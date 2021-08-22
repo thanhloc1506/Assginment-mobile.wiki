@@ -1,5 +1,5 @@
 # MyBK APIs
- * [[Home | MyBK]]
+ * [[Api rule | MyBK]]
 # Backend
  * User
      * [[Login | Login]]
