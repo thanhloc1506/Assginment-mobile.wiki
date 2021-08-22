@@ -1,11 +1,11 @@
-# Post /api/sign-up
+# Post /api/users/register
 
 ## 1. Summary
 
 Sign Up new user by:
  - username
  - password
- - email # must be verify email
+ - email # must be verified email
 
 ## 2. Optional Parameters
 
@@ -15,10 +15,10 @@ None
 
 | Parameter name | Description | Input requirement |
 | -----          |    -----    |         -----     |
-| username       | String      | not null      |
-| email       | String      | not null      |
-| password       | String      | not null      |
-| confirmPassword       | String      | not null      |
+| username       | string      | not null      |
+| email       | email      | not null      |
+| password       | string      | not null      |
+| confirmPassword       | string      | not null      |
 
 ## 4. Respone data when success
 
