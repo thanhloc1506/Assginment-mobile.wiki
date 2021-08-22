@@ -2,7 +2,9 @@
 
 ## 1. Sumary
 
-Login user with username and password
+Login user by
+  - username
+  - password
 
 ## 2. Optional parameters
 
