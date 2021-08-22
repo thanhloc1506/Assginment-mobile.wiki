@@ -38,5 +38,5 @@ None
 | Response Code | Description |
 | -----          |    -----    |
 | 201 OK      | Sign Up user success      |
-| 400 Bad Request Error  |Your Email has been taken! <br> Your Username has been taken! <br>Password and Confirmation are not identical. |
+| 400 Bad Request Error  |Your Email has been taken! <br>Password and Confirmation are not identical. |
 | 500 Internal Server Error | Something went wrong in server side |
