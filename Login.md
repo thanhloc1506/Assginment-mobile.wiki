@@ -34,3 +34,4 @@ None
 | -----          |    -----    |
 | 200 OK      | User login successfully, get access token in respone.data      |
 | 400 Bad Request Error  | Wrong credentials provided |
+| 500 Internal Server Error  | Somethine went wrong at server side |
