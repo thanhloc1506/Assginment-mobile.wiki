@@ -3,7 +3,7 @@
 ## 1. Sumary
 
 Login user by
-  - username
+  - email
   - password
 
 ## 2. Optional parameters
@@ -14,7 +14,7 @@ None
 
 | Parameter name | Description | Input requirement |
 | -----          |    -----    |     -----     |
-| username       | String      | not null      |
+| email       | String      | not null      |
 | password       | String      | not null      |
 
 ## 4. Respone data when success
