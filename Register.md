@@ -28,13 +28,7 @@ None
   statusCode: 201,
   result: {
      accessToken: string,
-     user: {
-       uid: number,
-       username: string,
-       email: string,
-       created_at: String # ISO Date
-       updated_at: String # ISO Date
-     }
+     user: USER_DATA  # User's data without password
   }
 }
 ```
