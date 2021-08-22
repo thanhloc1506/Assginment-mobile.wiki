@@ -3,3 +3,4 @@
 # Backend
  * User
      * [[Login | Login]]
+     * [[Register | Register]]
