@@ -33,5 +33,5 @@ None
 | Response Code | Description |
 | -----          |    -----    |
 | 200 OK      | User login successfully |
-| 400 Bad Request Error  | Wrong credentials provided |
+| 400 Bad Request | Wrong credentials provided |
 | 500 Internal Server Error  | Somethine went wrong at server side |
