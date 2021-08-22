@@ -1,4 +1,4 @@
-# POST /api/login
+# POST /api/users/login
 
 ## 1. Sumary
 
