@@ -39,4 +39,4 @@ None
 | -----          |    -----    |
 | 201 OK      | Sign Up user success      |
 | 400 Bad Request Error  |Your Email has been taken! <br>Password and Confirmation are not identical. |
-| 500 Internal Server Error | Something went wrong in server side |
+| 500 Internal Server Error | Something went wrong at server side |
