@@ -3,7 +3,7 @@
 ## 1. Summary
 
 Register new user by:
- - username
+ - fullname
  - password
  - email # must be verified email
 
@@ -15,7 +15,7 @@ None
 
 | Parameter name | Description | Input requirement |
 | -----          |    -----    |         -----     |
-| username       | string      | not null      |
+| fullname       | string      | not null      |
 | email       | email      | not null      |
 | password       | string      | not null      |
 | confirmPassword       | string      | not null      |
