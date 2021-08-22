@@ -21,7 +21,10 @@ None
 {
   success: true,
   statusCode: 200,
-  accessToken: String # user access token
+  result: {
+     accessToken: String # user access token
+     user: USER_DATA  # User's data without password
+  }
 }
 ```
 
