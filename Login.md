@@ -19,7 +19,8 @@ None
 
 ```
 {
-  success: true
+  success: true,
+  statusCode: 200,
   accessToken: String # user access token
 }
 ```
