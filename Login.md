@@ -4,7 +4,7 @@
 
 Login user with username and password
 
-## 2. Query parameters
+## 2. Optional parameters
 
 None
 
